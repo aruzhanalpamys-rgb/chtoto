@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stuffus Shop</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo">Stuffus</div>
+      <nav>
+        <a href="#">Beranda</a>
+        <a href="#" class="active">Shop</a>
+        <a href="#">Blog</a>
+      </nav>
+      <div class="search-bar">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search on Stuffus..."
+        />
+      </div>
+    </header>
+
+    <section class="hero">
+      <h1>Shop</h1>
+    </section>
+
+    <main class="container">
+      <aside class="sidebar">
+        <h3>Category</h3>
+        <ul id="categoryFilters">
+          <li class="filter-btn active" data-category="all">All Product</li>
+          <li class="filter-btn" data-category="Home">For Home</li>
+          <li class="filter-btn" data-category="Music">For Music</li>
+          <li class="filter-btn" data-category="Other">For Other</li>
+        </ul>
+      </aside>
+
+      <section class="products-section">
+        <div class="product-grid" id="productContainer"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
